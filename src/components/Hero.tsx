@@ -26,10 +26,12 @@ const Hero = () => {
               Digital Reality
             </span>
           </h1>
-          <p className='text-xl md:text-2xl text-gray-300 mb-12 max-w-3xl mx-auto animate-fade-in-up'>
-            We build innovative apps and create stunning web applications that
-            drive your business forward
-          </p>
+          <div className='flex justify-center'>
+            <p className='text-xl md:text-2xl text-gray-300 max-w-3xl animate-fade-in-up pt-2 pb-4'>
+              We build innovative apps and create stunning web applications that
+              drive your business forward
+            </p>
+          </div>
           <div className='flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up animation-delay-200'>
             <button
               onClick={() => scrollToSection("products")}
